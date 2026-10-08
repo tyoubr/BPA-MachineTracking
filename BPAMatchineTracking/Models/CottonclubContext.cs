@@ -141,6 +141,7 @@ namespace BPAMatchineTrack.Models
                 entity.Property(e => e.Model)
                     .HasMaxLength(50)
                     .IsUnicode(false);
+                entity.Property(e => e.ReturnDate).HasColumnName("RETURN_DATE").HasColumnType("datetime");
 
                 entity.Property(e => e.SRNO)
                     .HasMaxLength(50)

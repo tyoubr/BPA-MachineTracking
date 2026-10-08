@@ -56,6 +56,7 @@ public partial class tbl_Machine_Detail
     public string? SRNO { get; set; }
 
     public DateTime? Rcv_Date { get; set; }  // ✅ NEW COLUMN
+    public DateTime? ReturnDate { get; set; }  // ✅ NEW COLUMN
 
     public string? Capaity { get; set; }     // ✅ NEW COLUMN
     public string? Type { get; set; }     // ✅ NEW COLUMN

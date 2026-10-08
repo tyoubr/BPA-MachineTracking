@@ -172,7 +172,7 @@ namespace BPAMatchineTrack.Controllers
         [HttpPost]
         [ValidateAntiForgeryToken]
         [Authorize(Roles = "Admin,Super Admin")]
-        public async Task<IActionResult> Create([Bind("MCID,CID,MCNO,MTID,Name,BRID,Model,SRNO,Rcv_Date,Capaity,Type,P_System,Remarks,Status")] tbl_Machine_Detail tbl_Machine_Detail)
+        public async Task<IActionResult> Create([Bind("MCID,CID,MCNO,MTID,Name,BRID,Model,SRNO,Rcv_Date,ReturnDate,Capaity,Type,P_System,Remarks,Status")] tbl_Machine_Detail tbl_Machine_Detail)
         {
             if (IsDuplicateSRNO(tbl_Machine_Detail.SRNO))
             {
@@ -267,7 +267,7 @@ namespace BPAMatchineTrack.Controllers
         [HttpPost]
         [ValidateAntiForgeryToken]
         [Authorize(Roles = "Admin,Super Admin")]
-        public async Task<IActionResult> Edit(int id, [Bind("MCID,CID,MCNO,MTID,Name,BRID,Model,SRNO,Rcv_Date,Capaity,Type,P_System,Remarks,Status")] tbl_Machine_Detail tbl_Machine_Detail)
+        public async Task<IActionResult> Edit(int id, [Bind("MCID,CID,MCNO,MTID,Name,BRID,Model,SRNO,Rcv_Date,ReturnDate,Capaity,Type,P_System,Remarks,Status")] tbl_Machine_Detail tbl_Machine_Detail)
         {
             if (id != tbl_Machine_Detail.MCID)
             {

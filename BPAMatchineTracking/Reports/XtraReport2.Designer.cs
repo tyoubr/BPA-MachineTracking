@@ -155,6 +155,7 @@
             // CName
             // 
             this.CName.Description = "Select Company";
+            this.CName.MultiValue = true;
             this.CName.Name = "CName";
             dynamicListLookUpSettings1.DataMember = "Query";
             dynamicListLookUpSettings1.DataSource = this.sqlDataSource1;
@@ -173,7 +174,7 @@
             dynamicListLookUpSettings2.DataMember = "Query";
             dynamicListLookUpSettings2.DataSource = this.sqlDataSource1;
             dynamicListLookUpSettings2.DisplayMember = "Type";
-            dynamicListLookUpSettings2.FilterString = "[CName] = ?CName";
+            dynamicListLookUpSettings2.FilterString = "[CName] In (?CName)";
             dynamicListLookUpSettings2.SortMember = null;
             dynamicListLookUpSettings2.ValueMember = "Type";
             this.MType.ValueSourceSettings = dynamicListLookUpSettings2;
@@ -187,7 +188,7 @@
             dynamicListLookUpSettings3.DataMember = "Query";
             dynamicListLookUpSettings3.DataSource = this.sqlDataSource1;
             dynamicListLookUpSettings3.DisplayMember = "SRNO";
-            dynamicListLookUpSettings3.FilterString = "[CName] = ?CName And [Type] In (?MType)";
+            dynamicListLookUpSettings3.FilterString = "[CName] In (?CName) And [Type] In (?MType)";
             dynamicListLookUpSettings3.SortMember = null;
             dynamicListLookUpSettings3.ValueMember = "SRNO";
             this.SRNO.ValueSourceSettings = dynamicListLookUpSettings3;
@@ -202,7 +203,7 @@
             this.sqlDataSource1});
             this.DataMember = "Query";
             this.DataSource = this.sqlDataSource1;
-            this.FilterString = "[CName] = ?CName And [Type] In (?MType) And [SRNO] In (?SRNO)";
+            this.FilterString = "[CName] In (?CName) And [Type] In (?MType) And [SRNO] In (?SRNO)";
             this.Font = new DevExpress.Drawing.DXFont("Arial", 9.75F);
             this.Margins = new DevExpress.Drawing.DXMargins(2F, 3F, 4.166667F, 9.166667F);
             this.PageHeight = 200;
